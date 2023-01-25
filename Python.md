@@ -20,7 +20,7 @@ For conditional statements, python has the well-known `if:` `elif:` `else:` form
 If statements and elif statements must have conditions. the format of these can be seen in the example below:  
 `if boolean_expression:`  
 `     # do something`  
-`elif another_boolean_expression:  
+`elif another_boolean_expression:`  
 `    # do something else`  
 `else:`  
 `    # do another thing`
