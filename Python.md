@@ -10,7 +10,7 @@
 The overall syntax of python is similarly simplified, as will be seen in the further sections. All in all it results in a language that is very easy to read and use.
   ### Variables
 Variable definition is at its simplest in python. It requires no type definition (although type hints do exist)
-To declare/instantiate a variable one just needs the basic format: `name = value`.
+To declare/instantiate a variable one just needs the basic format: `name = value`. 
 Type hinting follows this format: `name: type = value`. Specifying a value is optional.
   ### loops/conditionals
 
