@@ -5,7 +5,7 @@
   ## Syntax & Semantics
   
   ### Code Structure
-  Python code, unlike many others, treats whitespace as significant. While it is standard practice to control indentation for the sake of readability in all languages, python as incorporated this into the syntax. This removes the need to have loop-defining braces {}, instead considering everything with the same indentation (locally) to be in the same loop/other structure. This leads to some cleaner-looking code but can cause confusion when whitespace is lost ore removed for some reason or another, as the ends of structures aren't rigidly defined.
+  Python code, unlike many others, treats whitespace as significant. While it is standard practice to control indentation for the sake of readability in all languages, python as incorporated this into the syntax. This removes the need to have loop-defining braces {}, instead considering everything with the same indentation (locally) to be in the same loop/other structure. The beginning of this indent is signified by a colon (:) at the end of the line defining the structure. This leads to some cleaner-looking code but can cause confusion when whitespace is lost ore removed for some reason or another, as the ends of structures aren't rigidly defined.
 
 The overall syntax of python is similarly simplified, as will be seen in the further sections. All in all it results in a language that is very easy to read and use.
   ### Variables
@@ -17,13 +17,25 @@ All the standard loops and conditionals one would expect are present in python.
 
 **CONDITIONALS:**  
 For conditional statements, python has the well-known `if:` `elif:` `else:` format. Elif and else must have an if statement proceeding them, but an if statement can exist on it's own. When one has both elif and else conditions, elif must proceed else. There can only be one else per if, but there can be multiple elifs.  
-If statements and elif statements must have conditions. the format of these can be seen in the example below:  
+If statements and elif statements must have a condition. This is always just a single boolean value, or expression to be evaluated into a boolean value. The format of these can be seen in the example below:  
 `if boolean_expression:`  
 `     # do something`  
 `elif another_boolean_expression:`  
 `    # do something else`  
 `else:`  
 `    # do another thing`
+
+**LOOPS:**  
+While:  
+While is somewhat similar to if, but rather than executing it's associated code only once, it executes it repeatedly, re-evaluating the condition on every loop until it comes out False. Its syntax is as follows:  
+`while boolean_expression:`  
+`    # do something repeatedly`  
+
+For:  
+Python's for loops operate like most other languages' for each loops. They take a variable name and an iterable, and execute the associated code once for each item in the iterable, with the item accessible through the given variable name. The syntax is as follows:  
+`for item in iterable:`  
+`    # do something that probably involves item and iterable`  
+The range() function can be helpful for recreating the functionality of most languages' standard for loops. More on that in functions.
   ### functions
 
   ### comments
