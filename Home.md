@@ -1,1 +1,1 @@
-Welcome to the Avery's Journal wiki!
+#Welcome to the Avery's Journal wiki!
