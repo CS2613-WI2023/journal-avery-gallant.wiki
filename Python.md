@@ -12,12 +12,12 @@ The overall syntax of python is similarly simplified, as will be seen in the fur
 Variable definition is at its simplest in python. It requires no type definition (although type hints do exist)  
 To declare/instantiate a variable one just needs the basic format: `name = value`.  
 Type hinting follows this format: `name: type = value`. Specifying a value is optional.
-  ### loops/conditionals
+  ### Loops/Conditionals
 All the standard loops and conditionals one would expect are present in python.  
 
 **CONDITIONALS:**  
-For conditional statements, python has the well-known `if:` `elif:` `else:` format. Elif and else must have an if statement proceeding them, but an if statement can exist on it's own. When one has both elif and else conditions, elif must proceed else. There can only be one else per if, but there can be multiple elifs.  
-If statements and elif statements must have a condition. This is always just a single boolean value, or expression to be evaluated into a boolean value. The format of these can be seen in the example below:  
+For conditional statements, python has the well-known `if:` `elif:` `else:` format. Elif and else must have an if statement preceding them, but an if statement can exist on it's own. When one has both elif and else conditions, elif must precede else. There can only be one else per if, but there can be multiple elifs.  
+If statements and elif statements must have a condition. This is always just a single boolean value, or expression to be evaluated into a boolean value. If True, the associated code is run. Otherwise, it is skipped. The format of these can be seen in the example below:  
 `if boolean_expression:`  
 `     # do something`  
 `elif another_boolean_expression:`  
@@ -36,11 +36,16 @@ Python's for loops operate like most other languages' for each loops. They take 
 `for item in iterable:`  
 `    # do something that probably involves item and iterable`  
 The range() function can be helpful for recreating the functionality of most languages' standard for loops. More on that in functions.
-  ### functions
+  ### Functions
 
-  ### comments
-
-  ### exceptions
+  ### Comments
+Comments in python are very simple. All text that follows a # for the rest of the line will be considered a comment. Multi-line comments do not exist in python.
+  ### Exceptions  
+Although we didn't work with exceptions in the assignment, I'll include some info about handling them anyway. In python exceptions are handled with a try and one or more except statement(s). These go hand in hand, you cannot have one without the other. The try statement contains the line of code liable to raise an exception, and optionally some other code associated with or requiring it. The except statement can specify a particular exception to catch, or just blindly catch all exceptions raised. Upon catching an exception, the code associated with the except block will be run. Some example syntax is as follows:  
+`try:`  
+`    # code that can throw an exception`  
+`except exception_type:`  
+`    # code to run on except`
 </details>
 
 <details>
