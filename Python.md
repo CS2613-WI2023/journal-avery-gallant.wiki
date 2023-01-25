@@ -37,7 +37,7 @@ Python's for loops operate like most other languages' for each loops. They take 
 `    # do something that probably involves item and iterable`  
 The range() function can be helpful for recreating the functionality of most languages' standard for loops. More on that in functions.
   ### Functions
-Functions are defined with the `def` keyword. following `def` is the name of the function, then the required parameters, separated by commas, all wrapped in parentheses. Parameters may be typehinted or/and optional, but all optional parameters must follow all mandatory ones. Typehints follow the same format as in variable definition. optional parameters have a full variable definition as a parameter, with the specified value used as the default in the case that the user does not provide a value. Example:
+Functions are defined with the `def` keyword. following `def` is the name of the function, then the required parameters, separated by commas, all wrapped in parentheses. Parameters may be typehinted or/and optional, but all optional parameters must follow all mandatory ones. Typehints follow the same format as in variable definition. optional parameters have a full variable definition as a parameter, with the specified value used as the default in the case that the user does not provide a value. Example:  
 `def example_function(mandatory_param, typed_param:type, optional_param=default_value):`  
 `    #do something`  
 
