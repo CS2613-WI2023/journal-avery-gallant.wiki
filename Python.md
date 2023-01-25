@@ -3,6 +3,16 @@
   <summary>Syntax & Semantics</summary>
 
   ## Syntax & Semantics
+  
+  ### Code Structure
+
+  ### Variables
+
+  ### loops/conditionals
+
+  ### functions
+
+  ### comments
 </details>
 
 <details>
