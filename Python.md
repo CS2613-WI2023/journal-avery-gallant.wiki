@@ -1,7 +1,7 @@
 <details>
-  <summary>Click me</summary>
+  <summary>Syntax & Semantics</summary>
 
-  ## Heading
+  ## Syntax & Semantics
   
 
 </details>
