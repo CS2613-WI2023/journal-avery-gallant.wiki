@@ -18,11 +18,11 @@ All the standard loops and conditionals one would expect are present in python.
 **CONDITIONALS:**  
 For conditional statements, python has the well-known `if:` `elif:` `else:` format. Elif and else must have an if statement proceeding them, but an if statement can exist on it's own. When one has both elif and else conditions, elif must proceed else. There can only be one else per if, but there can be multiple elifs.  
 If statements and elif statements must have conditions. the format of these can be seen in the example below:  
-`if boolean_expression:
-     # do something
-elif another_boolean_expression:
-    # do something else
-else:
+`if boolean_expression:  
+     # do something  
+elif another_boolean_expression:  
+    # do something else  
+else:  
     # do another thing`
   ### functions
 
