@@ -11,7 +11,17 @@ The overall syntax of python is similarly simplified, as will be seen in the fur
   ### Variables
 Variable definition is at its simplest in python. It requires no type definition (although type hints do exist)  
 To declare/instantiate a variable one just needs the basic format: `name = value`.  
-Type hinting follows this format: `name: type = value`. Specifying a value is optional.
+Type hinting follows this format: `name: type = value`. Specifying a value is optional.  
+
+Theres some syntax specific to indexing complex typed variables. It involves surrounding an index value in square braces next to the name of the variable, which will return a value depending on the rules defined by that particular complex type.
+
+List variables use this syntax. To access a particular element of a list, the index value used is an int n, and will return the nth element in the list. ex:  
+`list = [1, 2, 3, 4]`  
+`list[3]` will return the value 4
+
+Dictionaries also use this indexing syntax. They store data in a key/value format, both of which can be of any type. ex:
+`dict = {'a':1, 'b':2, 'c':3}`  
+`dict['a']` will return the value 1
   ### Loops/Conditionals
 All the standard loops and conditionals one would expect are present in python.  
 
@@ -78,6 +88,8 @@ Primitive types:
 The main few primitive types I consider important are boolean, int and float.
 Strings:
 Strings are a derived data type, so they have lots of useful function calls associated with them. To define a string, the " or ' characters are used. Any piece of text wrapped in those characters is considered a string. String functions that came in handy doing the assignment were: split(), which splits a string into a list of substrings, split on every instance of a substring specified in split's parameters.
+Complex types:
+Python's most useful built-in complex datatypes are lists [] and dictionaries {}. The list shares syntax with most other languages' arrays, but the functionality of them is much more like an arraylist. The main difference from arrays is that lists are not fixed length, allowing append() and extend() to be used to add elements and pop() to remove elements.
 
 </details>
 
