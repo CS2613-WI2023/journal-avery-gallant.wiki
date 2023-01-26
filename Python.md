@@ -87,4 +87,6 @@ Strings are a derived data type, so they have lots of useful function calls asso
   ## Under-the-hood
 Python is compiled into bytecode which is then interpreted by a virtual machine. This makes it very portable, and runnable by any device with the virtual machine installed.  
 Python very extensively abstracts away memory management, the programmer has little to no control over what happens to things stored in memory or when. This is handled in part by the garbage collector, which is able to decide when to do away with stale data to free up memory.
+
+Python intends to achieve the functionality of both scripting and programming focused languages. It has the feature set and functionality to be used as either, as it's very quick and easy to write and run a script but also robust enough to make more advanced apps.
 </details>
