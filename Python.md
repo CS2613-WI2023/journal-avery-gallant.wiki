@@ -35,9 +35,9 @@ For:
 Python's for loops operate like most other languages' for each loops. They take a variable name and an iterable, and execute the associated code once for each item in the iterable, with the item accessible through the given variable name. The syntax is as follows:  
 `for item in iterable:`  
 `    # do something that probably involves item and iterable`  
-The range() function can be helpful for recreating the functionality of most languages' standard for loops. More on that in functions.
+The range() function can be helpful for recreating the functionality of most languages' standard for loops. It returns a numeric iterator, which can be useful for indexing lists or other purposes that require knowing which iteration is occurring.
   ### Functions
-Functions are defined with the `def` keyword. following `def` is the name of the function, then the required parameters, separated by commas, all wrapped in parentheses. Parameters may be typehinted or/and optional, but all optional parameters must follow all mandatory ones. Typehints follow the same format as in variable definition. optional parameters have a full variable definition as a parameter, with the specified value used as the default in the case that the user does not provide a value. Example:  
+Functions are defined with the `def` keyword. Following `def` is the name of the function, then the required parameters, separated by commas, all wrapped in parentheses. Parameters may be typehinted or/and optional, but all optional parameters must follow all mandatory ones. Typehints follow the same format as in variable definition. optional parameters have a full variable definition as a parameter, with the specified value used as the default in the case that the user does not provide a value. Example:  
 `def example_function(mandatory_param, typed_param:type, optional_param=default_value):`  
 `    #do something`  
 
@@ -57,18 +57,34 @@ Although we didn't work with exceptions in the assignment, I'll include some inf
   <summary>Supported Paradigms</summary>
 
   ## Supported Paradigms
+Python is an object-oriented language, but doesn't follow object-oriented design as strictly as languages like java. For example, I could write and run a small script without all of the class and function definition that java requires. 
 
+Python is very abstracted. Best example of this is the variables. A lot of the work involved in considering types and memory usage is abtracted away, resulting in python variables being very easy to use. As a result of this any programs written in the language will run slower than their other-language counterparts. This is a result of all of the extra processing offloaded from the user onto the interpreter. This can be beneficial or detrimental depending on the context.  
+Related to this, and as mentioned in the syntax section, variables in python are dynamically typed, but it allows type hinting.
+
+Python has no pointer functionality, it operates solely on reference.
+
+Python supports most common class structure related concepts, like inheritance, and overriding. It does not support overloading, however, in part because function parameters are not typed.  
+
+Polymorphism is supported in python. Many built in functions (for example, len()) can operate on a variety of different data types, and users can create functions with similar functionality. This is made very easy by the dynamically typed variables.
 </details>
 
 <details>
   <summary>Data Structures and Libraries</summary>
 
   ## Data Structures and Libraries
+  ### Data Structures
+Primitive types:
+The main few primitive types I consider important are boolean, int and float.
+Strings:
+Strings are a derived data type, so they have lots of useful function calls associated with them. To define a string, the " or ' characters are used. Any piece of text wrapped in those characters is considered a string. String functions that came in handy doing the assignment were: split(), which splits a string into a list of substrings, split on every instance of a substring specified in split's parameters.
+
 </details>
 
 <details>
   <summary>Under-the-hood</summary>
 
   ## Under-the-hood
-  
+Python is a compiled language, compiled into bytecode which is then interpreted by a virtual machine.
+Python very extensively abstracts away memory management, the programmer has little to no control over what happens to things stored in memory or when. This is handled in part by the garbage collector, which is able to decide when to do away with stale data to free up memory.
 </details>
