@@ -89,7 +89,14 @@ The main few primitive types I consider important are boolean, int and float.
 Strings:
 Strings are a derived data type, so they have lots of useful function calls associated with them. To define a string, the " or ' characters are used. Any piece of text wrapped in those characters is considered a string. String functions that came in handy doing the assignment were: split(), which splits a string into a list of substrings, split on every instance of a substring specified in split's parameters.
 Complex types:
-Python's most useful built-in complex datatypes are lists [] and dictionaries {}. The list shares syntax with most other languages' arrays, but the functionality of them is much more like an arraylist. The main difference from arrays is that lists are not fixed length, allowing append() and extend() to be used to add elements and pop() to remove elements.
+Python's most useful built-in complex datatypes (in my opinion) are lists [] and dictionaries {}. The list shares syntax with most other languages' arrays, but the functionality of them is much more like an arraylist. The main difference from arrays is that lists are not fixed length, allowing append() and extend() to be used to add elements and pop() to remove elements. Dictionaries are similar to lists, but rather than indexing elements by their position in the object, each value has a user defined key that is used as an index.
+
+### Libraries
+Math:  
+The math library is full of many useful math functions. In the assignment, I used it for the rounding functions ceil() and floor(), which round a number up and down, respectively. Other functions I've used in the past are pow() to work with exponents, sqrt() to take the square root of a number, and it has pretty much any other math function one can think of.
+
+Csv:  
+The csv library contains utilities for working with csv files. I used this in the assignment specifically for its functionality of writing lists to csv files as rows.
 
 </details>
 
