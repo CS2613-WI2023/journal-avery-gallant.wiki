@@ -52,7 +52,7 @@ According to [MDN web docs](https://developer.mozilla.org/en-US/docs/Glossary/Pr
 Complex types:  
 JavaScript supports some complex data structures, those important to the assignment were Objects, arrays, and dictionaries.  
 As with most object-supporting languages, JavaScript allows programmers to create their own complex types through the use of objects. These can be created as shown [here](https://www.tutorialspoint.com/What-are-Complex-Data-types-in-JavaScript#:~:text=The%20typeof%20operator%20is%20used,are%20called%20complex%20data%20types.), or through the use of a class as a template. And, of course, the language has some built-in objects for programmers to use as well.  
-Like python's lists, JavaScript's arrays are more versatile than most. They allow the use of push() to append items, and pop() to remove them.  
+Like python's lists, JavaScript's arrays are more versatile than most. They allow the use of `push()` to append items, and `pop()` to remove them.  
 JavaScript's dictionaries fit the standard implementation of values accessed by keys.
 
 ### Libraries
