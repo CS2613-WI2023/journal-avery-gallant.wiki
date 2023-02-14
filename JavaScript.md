@@ -45,7 +45,10 @@ eptions
 
   ## Data Structures and Libraries
   ### Data Structures
-Primitive types:
+Primitive types:  
+According to [MDN web docs](https://developer.mozilla.org/en-US/docs/Glossary/Primitive), JavaScript claims primitive types to be data that is not an object, and has no methods or properties. These types are: `string`, `number`, `bigint`, `boolean`, `undefined`, `symbol`, and `null`. Despite having no properties or methods, JavaScript's implementation makes them appear as if they do. Ex. from assignment:
+![image](https://user-images.githubusercontent.com/64525452/218863325-1562f39b-de16-4737-a734-db6a57755054.png)
+
 
 Strings:
 
