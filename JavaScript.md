@@ -46,14 +46,14 @@ eptions
   ## Data Structures and Libraries
   ### Data Structures
 Primitive types:  
-According to [MDN web docs](https://developer.mozilla.org/en-US/docs/Glossary/Primitive), JavaScript claims primitive types to be data that is not an object, and has no methods or properties. These types are: `string`, `number`, `bigint`, `boolean`, `undefined`, `symbol`, and `null`. Despite having no properties or methods, JavaScript's implementation makes them appear as if they do. Ex. from assignment:
-![image](https://user-images.githubusercontent.com/64525452/218863325-1562f39b-de16-4737-a734-db6a57755054.png)
+According to [MDN web docs](https://developer.mozilla.org/en-US/docs/Glossary/Primitive), JavaScript claims primitive types to be data that is not an object, and has no methods or properties. These types are: `string`, `number`, `bigint`, `boolean`, `undefined`, `symbol`, and `null`. Despite having no properties or methods, JavaScript's implementation makes them appear as if they do. An example from the assignment:
+![image](https://user-images.githubusercontent.com/64525452/218863325-1562f39b-de16-4737-a734-db6a57755054.png)  
 
-
-Strings:
-
-Complex types:
-
+Complex types:  
+JavaScript supports some complex data structures, those important to the assignment were Objects, arrays, and dictionaries.  
+As with most object-supporting languages, JavaScript allows programmers to create their own complex types through the use of objects. These can be created as shown [here](https://www.tutorialspoint.com/What-are-Complex-Data-types-in-JavaScript#:~:text=The%20typeof%20operator%20is%20used,are%20called%20complex%20data%20types.), or through the use of a class as a template. And, of course, the language has some built-in objects for programmers to use as well.  
+Like python's lists, JavaScript's arrays are more versatile than most. They allow the use of push() to append items, and pop() to remove them.  
+JavaScript's dictionaries fit the standard implementation of values accessed by keys.
 
 ### Libraries
 
