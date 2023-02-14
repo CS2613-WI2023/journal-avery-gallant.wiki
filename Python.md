@@ -84,11 +84,13 @@ Polymorphism is supported in python. Many built in functions (for example, len()
 
   ## Data Structures and Libraries
   ### Data Structures
-Primitive types:
-The main few primitive types I consider important are boolean, int and float.
-Strings:
-Strings are a derived data type, so they have lots of useful function calls associated with them. To define a string, the " or ' characters are used. Any piece of text wrapped in those characters is considered a string. String functions that came in handy doing the assignment were: split(), which splits a string into a list of substrings, split on every instance of a substring specified in split's parameters.
-Complex types:
+Primitive types:  
+The main few primitive types I consider important are boolean, int and float.  
+
+Strings:  
+Strings are a derived data type, so they have lots of useful function calls associated with them. To define a string, the " or ' characters are used. Any piece of text wrapped in those characters is considered a string. String functions that came in handy doing the assignment were: split(), which splits a string into a list of substrings, split on every instance of a substring specified in split's parameters.  
+
+Complex types:  
 Python's most useful built-in complex datatypes (in my opinion) are lists [] and dictionaries {}. The list shares syntax with most other languages' arrays, but the functionality of them is much more like an arraylist. The main difference from arrays is that lists are not fixed length, allowing append() and extend() to be used to add elements and pop() to remove elements. Dictionaries are similar to lists, but rather than indexing elements by their position in the object, each value has a user defined key that is used as an index.
 
 ### Libraries
