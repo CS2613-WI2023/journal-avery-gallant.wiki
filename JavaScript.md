@@ -57,22 +57,25 @@ JavaScript's dictionaries fit the standard implementation of values accessed by 
 
 ### Libraries
 prompt-sync:  
-I used this library to concurrently receive user input before beginning the api calling process. It allows the user access to a method which prints the parameter string to console, then blocks until input is received. [Here's where I discovered it.](https://sebhastian.com/javascript-console-input/) Example of import and use:  
+I used this library to concurrently receive user input before beginning the api calling process. It allows the user access to a method which prints the parameter string to console, then blocks until input is received. [Here's where I discovered it.](https://sebhastian.com/javascript-console-input/)  Example of import and use:  
 ![image](https://user-images.githubusercontent.com/64525452/218868575-a06c356c-5efd-474b-a30c-252fdc51dbc7.png)  
 ![image](https://user-images.githubusercontent.com/64525452/218868665-fe274bdd-f12e-4fdf-93fc-b6b432565f01.png)  
 
 fs:  
-This library enables easy synchronous reading of a text file into a string variable. I used the method readFileSync, which takes in as parameters the filepath as a sring, as well as encoding options as the second parameter. [Found from this article](https://nodejs.dev/en/learn/reading-files-with-nodejs/). Example of import and use:  
+This library enables easy synchronous reading of a text file into a string variable. I used the method readFileSync, which takes in as parameters the filepath as a sring, as well as encoding options as the second parameter. [Found from this article](https://nodejs.dev/en/learn/reading-files-with-nodejs/).  
+Example of import and use:  
 ![image](https://user-images.githubusercontent.com/64525452/218869682-e622769b-befd-46d5-9b1c-03a1ab9fda7b.png)  
 ![image](https://user-images.githubusercontent.com/64525452/218869817-c6e75573-3d03-4681-a8e2-735166ee78a9.png)  
 
 axios:  
-The code snipped I used axios for was provided by [rapidapi](https://rapidapi.com/googlecloud/api/google-translate1). Axios is used for sending requests to an api, as well as receiving the response. I used the asynchronous function request(), which returns the response to a callback function. Example of import and use:  
+The code snipped I used axios for was provided by [rapidapi](https://rapidapi.com/googlecloud/api/google-translate1). Axios is used for sending requests to an api, as well as receiving the response. I used the asynchronous function request(), which returns the response to a callback function.  
+Example of import and use:  
 ![image](https://user-images.githubusercontent.com/64525452/218875197-0f98169a-0115-4355-a5fb-256e009581f2.png)  
 ![image](https://user-images.githubusercontent.com/64525452/218875267-8e56e0e0-d832-409f-a4e7-2f56efc28c41.png)  
 
 jest:  
-Jest is a unit testing library, which provides the ability to create tests and assertions (as well as some other stuff outside the scope of this assignment). I followed [this tutorial](https://zetcode.com/javascript/jest/) provided on the assignment to build my tests. The test declaration takes two parameters. The first is a string descriptor of what the test does, and the second is a callback function which contains the test. Tests are built using the expect().toBe() sequence. Both of these take in a  value as a parameter, and if the values match then that test case passes. Example of use:  
+Jest is a unit testing library, which provides the ability to create tests and assertions (as well as some other stuff outside the scope of this assignment). I followed [this tutorial](https://zetcode.com/javascript/jest/) provided on the assignment to build my tests. The test declaration takes two parameters. The first is a string descriptor of what the test does, and the second is a callback function which contains the test. Tests are built using the expect().toBe() sequence. Both of these take in a  value as a parameter, and if the values match then that test case passes.  
+Example of use:  
 ![image](https://user-images.githubusercontent.com/64525452/218877693-e2979da3-29ad-412e-83fd-23ac41b27784.png)
 
 </details>
