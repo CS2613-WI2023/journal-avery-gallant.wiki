@@ -5,7 +5,7 @@
   ## Syntax & Semantics
   
   ### Code Structure
-javascript, unlike python, does not have significant whitespace. Subsections of code are surrounded by curly braces, and it is up to the programmer to determine how code should be indented.  
+JavaScript, unlike python, does not have significant whitespace. Subsections of code are surrounded by curly braces, and it is up to the programmer to determine how code should be indented. Curly braces aren't necessary for single-line blocks of code. Individual lines are ended by semicolons rather than whitespace, but these are not mandatory since JavaScript has an automatic semicolon insertion feature (but this is based on whitespace which can result in [problems](https://stackoverflow.com/questions/38146185/is-whitespace-important-in-javascript)). 
 
   ### Variables
 Variable definition in javascript is signified by one of three keywords: let, var, and const. let and var both define variables, but they imply scope differently from one another. Variables defined with let are scoped only to the current block, while var scopes a variable to the current function. const defines a constant, meaning it's value cannot be changed after definition. Constants have the same scope as variables defined with let. Following the keyword, one needs only provide the name of the variable, equals, and the value.  
@@ -21,10 +21,12 @@ Defining and indexing an array:
 Defining and indexing a dictionary:  
 ![image](https://user-images.githubusercontent.com/64525452/218899299-3fdc7db9-53b4-4c9c-a2cc-f1176059ac12.png)
   ### Loops/Conditionals
-lops  
+All the standard loops and conditionals that one would expect are present in JavaScript.
 
 **CONDITIONALS:**  
-coditional  
+Javascript follows the classic `if:` `else if:` `else:` format that many other languages do. The description of their behaviour is similar to [that of python's](https://github.com/CS2613-WI2023/journal-avery-gallant/wiki/Python#loopsconditionals), but rather than accepting on a boolean true, they accept on any [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) value.  
+Example:  
+![image](https://user-images.githubusercontent.com/64525452/218902302-0f93a80d-a170-452f-a120-96f607008156.png)
 
 **LOOPS:**  
 While:  
