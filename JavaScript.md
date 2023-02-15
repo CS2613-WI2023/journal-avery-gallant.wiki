@@ -40,14 +40,15 @@ Example:
 ![image](https://user-images.githubusercontent.com/64525452/218905957-5bc0c4e8-6aa7-4f90-b566-50ef5563a7e4.png)
 
   ### Functions
-funions  
+[Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions) in JavaScript are defined with the `function` keyword. Following the keyword, a name and parameters must be provided. Parameters can be given [default values](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters) by simply making them equal a value in the definition. All parameters are optional, and default to `undefined` if no default value is provided. Calling a function looks much the same as defining one, but the keyword is dropped, and the parameters are replaced with the intended values. A function has the option of returning a value, in which case one can put that value in a variable by setting it equal to the function call.  
+Example of Function:  
+![image](https://user-images.githubusercontent.com/64525452/218908861-74158997-8adf-4400-b8b1-c3da51a96d10.png)
+
+[Anonymous functions](https://www.javascripttutorial.net/javascript-anonymous-functions/) are functions defined without a name. These are often used as callback functions, and get defined in the parameters of another function call. There are two syntaxes for anonymous functions, both of which can be seen in this example:  
+![image](https://user-images.githubusercontent.com/64525452/218909725-9f405f53-1cc8-4920-950c-79787545ceb7.png)   
 
   ### Comments
-comets  
-
-  ### Exceptions  
-eptions  
-
+JavaScript supports both single and multi-line [comments](https://www.w3schools.com/js/js_comments.asp). Single line comments are signified by `//` and multi-line comments start with `/*` and end with `*/`.  
 </details>
 
 <details>
