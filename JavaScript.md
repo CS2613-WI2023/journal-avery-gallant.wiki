@@ -5,11 +5,21 @@
   ## Syntax & Semantics
   
   ### Code Structure
-code structure  
+javascript, unlike python, does not have significant whitespace. Subsections of code are surrounded by curly braces, and it is up to the programmer to determine how code should be indented.  
 
   ### Variables
-variables  
+Variable definition in javascript is signified by one of three keywords: let, var, and const. let and var both define variables, but they imply scope differently from one another. Variables defined with let are scoped only to the current block, while var scopes a variable to the current function. const defines a constant, meaning it's value cannot be changed after definition. Constants have the same scope as variables defined with let. Following the keyword, one needs only provide the name of the variable, equals, and the value.  
+Defining variables and a constant:  
+![image](https://user-images.githubusercontent.com/64525452/218895763-47cdc546-fc2c-4642-84c0-e9134508e292.png)
 
+  ### Data Structures  
+[Arrays](https://www.w3schools.com/js/js_arrays.asp) are defined like any other variable, but the value has to be of the format [item1, item2, ... itemN] or just [] for an empty array. To access elements of the array one just has to give the variable name alongside [index], where index is an positive integer or string number corresponding to an element of the array.  
+Defining and indexing an array:  
+![image](https://user-images.githubusercontent.com/64525452/218897830-232fcd36-21d4-4aa6-8b01-ab922387a310.png)  
+
+[Dictionaries](https://pietschsoft.com/post/2015/09/05/javascript-basics-how-to-create-a-dictionary-with-keyvalue-pairs) don't explicitly exist in javascript but can be created using objects. The syntax for this is similar to arrays but uses curly braces: {key1:value1, key2:value2} or just {}. They are indexed just like arrays, but the key can be anything, not just a number.  
+Defining and indexing a dictionary:  
+![image](https://user-images.githubusercontent.com/64525452/218899299-3fdc7db9-53b4-4c9c-a2cc-f1176059ac12.png)
   ### Loops/Conditionals
 lops  
 
@@ -36,7 +46,7 @@ eptions
   <summary>Supported Paradigms</summary>
 
   ## Supported Paradigms
-  From what I've seen, JavaScript has a very heavy focus on asynchronous programming and callbacks. The presence of promises makes asynchronous behavior very easy to work with, and along with being able to define callback functions in parameters it makes for some very unique code structure. This focus on asynchronicity was likely brought about due to JavaScript often being used to build websites, which brings about a lot of variable-time operations like api calls and user interactions. As can be seen in [this thread](https://stackoverflow.com/questions/107464/is-javascript-object-oriented#:~:text=JavaScript%20is%20object%2Doriented%2C%20but,languages%20like%20JavaScript%20and%20Self.&text=Save%20this%20answer.,-Show%20activity%20on) that I found, there is some contention over whether or not JavaScript can be considered object oriented. Generally though, it seems as though its object oriented enough for most to consider it that. One of the points people bring up is that it doesn't technically have classes, instead having prototypes with some syntax that makes them look like classes ([More info here](https://stackoverflow.com/questions/2752868/does-javascript-have-classes)). These pseudo classes support inheritance, but not multiple inheritance. JavaScript is very dynamically typed, similarly to python, although you can still provide type hints. The syntax overall is very reminiscent of java, but still has some unique elements.
+  From what I've seen, JavaScript has a very heavy focus on asynchronous programming and callbacks. The presence of promises makes asynchronous behavior very easy to work with, and along with being able to define callback functions in parameters it makes for some very unique code structure. This focus on asynchronicity was likely brought about due to JavaScript often being used to build websites, which brings about a lot of variable-time operations like api calls and user interactions. As can be seen in [this thread](https://stackoverflow.com/questions/107464/is-javascript-object-oriented#:~:text=JavaScript%20is%20object%2Doriented%2C%20but,languages%20like%20JavaScript%20and%20Self.&text=Save%20this%20answer.,-Show%20activity%20on) that I found, there is some contention over whether or not JavaScript can be considered object oriented. Generally though, it seems as though its object oriented enough for most to consider it that. One of the points people bring up is that it doesn't technically have classes, instead having prototypes with some syntax that makes them look like classes ([More info here](https://stackoverflow.com/questions/2752868/does-javascript-have-classes)). These pseudo classes support inheritance, but not multiple inheritance. JavaScript is very dynamically typed, similarly to python, although you can not provide type hints. The syntax overall is very reminiscent of java, but still has some unique elements.
 
 </details>
 
@@ -50,7 +60,7 @@ According to [MDN web docs](https://developer.mozilla.org/en-US/docs/Glossary/Pr
 ![image](https://user-images.githubusercontent.com/64525452/218863325-1562f39b-de16-4737-a734-db6a57755054.png)  
 
 Complex types:  
-JavaScript supports some complex data structures, those important to the assignment were objects, arrays, and dictionaries.  
+JavaScript supports some complex data structures, those important to the assignment were objects, [arrays](https://www.w3schools.com/js/js_arrays.asp), and [dictionaries](https://pietschsoft.com/post/2015/09/05/javascript-basics-how-to-create-a-dictionary-with-keyvalue-pairs) (which don't explicitly exist but can be faked using objects).  
 As with most object-supporting languages, JavaScript allows programmers to create their own complex types through the use of objects. These can be created as shown [here](https://www.tutorialspoint.com/What-are-Complex-Data-types-in-JavaScript#:~:text=The%20typeof%20operator%20is%20used,are%20called%20complex%20data%20types.), or through the use of a class as a template. And, of course, the language has some built-in objects for programmers to use as well, such as the very important promises.  
 Like python's lists, JavaScript's arrays are more versatile than most. They allow the use of `push()` to append items, and `pop()` to remove them.  
 JavaScript's dictionaries fit the standard implementation of values accessed by keys.
