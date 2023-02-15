@@ -26,7 +26,7 @@ All the standard loops and conditionals that one would expect are present in Jav
 **CONDITIONALS:**  
 Javascript follows the classic `if:` `else if:` `else:` format that many other languages do. The description of their behaviour is similar to [that of python's](https://github.com/CS2613-WI2023/journal-avery-gallant/wiki/Python#loopsconditionals), but rather than accepting on a boolean true, they accept on any [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) value.  
 Example:  
-![image](https://user-images.githubusercontent.com/64525452/218902302-0f93a80d-a170-452f-a120-96f607008156.png)
+![image](https://user-images.githubusercontent.com/64525452/218906783-c10b7766-7749-41c1-a19d-0e79085f37f9.png)
 
 **LOOPS:**  
 [While](https://www.w3schools.com/js/js_loop_while.asp):  
