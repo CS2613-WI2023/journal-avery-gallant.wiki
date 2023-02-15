@@ -8,18 +8,19 @@
 JavaScript, unlike python, does not have significant whitespace. Subsections of code are surrounded by curly braces, and it is up to the programmer to determine how code should be indented. Curly braces aren't necessary for single-line blocks of code. Individual lines are ended by semicolons rather than whitespace, but these are not mandatory since JavaScript has an automatic semicolon insertion feature (but this is based on whitespace which can result in [problems](https://stackoverflow.com/questions/38146185/is-whitespace-important-in-javascript)). 
 
   ### Variables
-[Variable definition](https://www.tutorialsteacher.com/javascript/javascript-variable#:~:text=Variables%20can%20be%20declared%20and,of%20where%20they%20are%20declared.) in JavaScript is signified by one of three keywords: let, var, and const. let and var both define variables, but they imply scope differently from one another. Variables defined with let are scoped only to the current block, while var scopes a variable to the current function. const defines a constant, meaning it's value cannot be changed after definition. Constants have the same scope as variables defined with let. Following the keyword, one needs only provide the name of the variable, equals, and the value.  
+[Variable definition](https://www.tutorialsteacher.com/javascript/javascript-variable#:~:text=Variables%20can%20be%20declared%20and,of%20where%20they%20are%20declared.) in JavaScript is signified by one of three keywords: `let`, `var`, and `const`. `let` and `var` both define variables, but they imply scope differently from one another. Variables defined with `let` are scoped only to the current block, while `var` scopes a variable to the current function. `const` defines a constant, meaning it's value cannot be changed after definition. Constants have the same scope as variables defined with `let`. Following the keyword, one needs only provide the name of the variable, equals, and the value.  
 Defining variables and a constant:  
 ![image](https://user-images.githubusercontent.com/64525452/218895763-47cdc546-fc2c-4642-84c0-e9134508e292.png)
 
   ### Data Structures  
-[Arrays](https://www.w3schools.com/js/js_arrays.asp) are defined like any other variable, but the value has to be of the format [item1, item2, ... itemN] or just [] for an empty array. To access elements of the array one just has to give the variable name alongside [index], where index is an positive integer or string number corresponding to an element of the array.  
+[Arrays](https://www.w3schools.com/js/js_arrays.asp) are defined like any other variable, but the value has to be of the format `[item1, item2, ... itemN]` or just `[]` for an empty array. To access elements of the array one just has to give the variable name alongside `[index]`, where `index` is a positive integer or string number corresponding to an element of the array.  
 Defining and indexing an array:  
 ![image](https://user-images.githubusercontent.com/64525452/218897830-232fcd36-21d4-4aa6-8b01-ab922387a310.png)  
 
-[Dictionaries](https://pietschsoft.com/post/2015/09/05/javascript-basics-how-to-create-a-dictionary-with-keyvalue-pairs) don't explicitly exist in javascript but can be created using objects. The syntax for this is similar to arrays but uses curly braces: {key1:value1, key2:value2} or just {}. They are indexed just like arrays, but the key can be anything, not just a number.  
+[Dictionaries](https://pietschsoft.com/post/2015/09/05/javascript-basics-how-to-create-a-dictionary-with-keyvalue-pairs) don't explicitly exist in JavaScript but can be created using objects. The syntax for this is similar to arrays but uses curly braces: `{key1:value1, key2:value2}` or just `{}`. They are indexed just like arrays, but the key can be anything, not just a number.  
 Defining and indexing a dictionary:  
-![image](https://user-images.githubusercontent.com/64525452/218899299-3fdc7db9-53b4-4c9c-a2cc-f1176059ac12.png)
+![image](https://user-images.githubusercontent.com/64525452/218899299-3fdc7db9-53b4-4c9c-a2cc-f1176059ac12.png) 
+
   ### Loops/Conditionals
 All the standard loops and conditionals that one would expect are present in JavaScript.
 
@@ -44,7 +45,7 @@ Example:
 Example of Function:  
 ![image](https://user-images.githubusercontent.com/64525452/218908861-74158997-8adf-4400-b8b1-c3da51a96d10.png)
 
-[Anonymous functions](https://www.javascripttutorial.net/javascript-anonymous-functions/) are functions defined without a name. These are often used as callback functions, and get defined in the parameters of another function call. There are two syntaxes for anonymous functions, both of which can be seen in this example:  
+[Anonymous functions](https://www.javascripttutorial.net/javascript-anonymous-functions/) are functions defined without a name. These are often used as callback functions, and get defined in the parameters of another function call. There are two syntaxes for anonymous functions, both of which can be seen in this example, which provides two callback functions as parameters for `someFunc`:  
 ![image](https://user-images.githubusercontent.com/64525452/218909725-9f405f53-1cc8-4920-950c-79787545ceb7.png)   
 
   ### Comments
