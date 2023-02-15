@@ -29,9 +29,15 @@ Example:
 ![image](https://user-images.githubusercontent.com/64525452/218902302-0f93a80d-a170-452f-a120-96f607008156.png)
 
 **LOOPS:**  
-While:  
+[While](https://www.w3schools.com/js/js_loop_while.asp):  
+While loops operate like if statements, but they repeat their associated code until their condition is no longer truthy, re-evaluating it at the start of every loop.  
+Example:  
+![image](https://user-images.githubusercontent.com/64525452/218904925-c09d251d-1ff2-401b-b28a-2652699273c3.png)  
 
-For:  
+[For](https://www.w3schools.com/js/js_loop_for.asp):  
+JavaScript uses the common three parameter model of for loop: `for(initial; condition; repeat)`. the `initial` statement executes once at the beginning of the loop, `condition` is checked each loop to determine if it should continue or break, and the `repeat` statement is run every loop.  
+Example:  
+![image](https://user-images.githubusercontent.com/64525452/218905957-5bc0c4e8-6aa7-4f90-b566-50ef5563a7e4.png)
 
   ### Functions
 funions  
