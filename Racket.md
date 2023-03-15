@@ -71,12 +71,8 @@ Like python's lists, JavaScript's arrays are more versatile than most. They allo
 JavaScript's dictionaries fit the standard implementation of values accessed by keys.
 
 ### Libraries
-prompt-sync:  
-I used this library to concurrently receive user input before beginning the api calling process. It allows the user access to a method which prints the parameter string to console, then blocks until input is received. [Here's where I discovered it.](https://sebhastian.com/javascript-console-input/)  Example of import and use:  
-![image](https://user-images.githubusercontent.com/64525452/218868575-a06c356c-5efd-474b-a30c-252fdc51dbc7.png)  
-![image](https://user-images.githubusercontent.com/64525452/218868665-fe274bdd-f12e-4fdf-93fc-b6b432565f01.png)  
-
-
+Aside from the standard library, I used only one library.  
+math/special-functions provided the gamma function, which I used to calculate the factorials in question 3.  
 
 </details>
 
