@@ -5,35 +5,21 @@
   ## Syntax & Semantics
   
   ### Code Structure
-Racket is wildly different from the other languages covered so far in this course, in many ways. Syntactically, aside from the special characters  ( ) [ ] { } " , ' ` ; # | \ as well as number constants, almost every sequence of characters is treated as an identifier. An identifier is used in conjunction with the word define and an expression (and optionally some other identifiers as parameters) to bind that identifier to the expression. Ex: (define (name arg1 arg2 ... argN) expression). From there on the identifier, along with it's args if defined with some, will act like an alias for the expression it was defined with. Depending on the expression used, this can act as a constant or a function call.   
+Racket is wildly different from the other languages covered so far in this course, in many ways. Syntactically, aside from the special characters  ( ) [ ] { } " , ' ` ; # | \ as well as number constants, almost every sequence of characters is treated as an identifier. An identifier is used in conjunction with the word define and an expression (and optionally some other identifiers as parameters) to bind that identifier to the expression. Ex: (define (name arg1 arg2 ... argN) expression). From there on the identifier, along with it's args if defined with some, will act like an alias for the expression it was defined with. Depending on the expression used, this can act as a constant or a function call.  
+Racket code is very simple, consisting almost entirely of parentheses and identifiers. For this reason, there's not nearly as much to describe as in other languages, but I'll cover some situations I found important in addition to the basic syntax.  
 
   ### Data Structures  
-[Arrays](https://www.w3schools.com/js/js_arrays.asp) are defined like any other variable, but the value has to be of the format `[item1, item2, ... itemN]` or just `[]` for an empty array. To access elements of the array one just has to give the variable name alongside `[index]`, where `index` is a positive integer or string number corresponding to an element of the array.  
-Defining and indexing an array:  
-![image](https://user-images.githubusercontent.com/64525452/218897830-232fcd36-21d4-4aa6-8b01-ab922387a310.png)  
-
-[Dictionaries](https://pietschsoft.com/post/2015/09/05/javascript-basics-how-to-create-a-dictionary-with-keyvalue-pairs) don't explicitly exist in JavaScript but can be created using objects. The syntax for this is similar to arrays but uses curly braces: `{key1:value1, key2:value2}` or just `{}`. They are indexed just like arrays, but the key can be anything, not just a number.  
-Defining and indexing a dictionary:  
-![image](https://user-images.githubusercontent.com/64525452/218899299-3fdc7db9-53b4-4c9c-a2cc-f1176059ac12.png) 
+[Lists](https://docs.racket-lang.org/reference/pairs.html) are defined with `'(list contents)`, or one of the several list-building functions provided by racket.
 
   ### Loops/Conditionals
-All the standard loops and conditionals that one would expect are present in JavaScript.
+Racket handles loops and conditionals much differently from other languages.
 
 **CONDITIONALS:**  
-Javascript follows the classic `if:` `else if:` `else:` format that many other languages do. The description of their behaviour is similar to [that of python's](https://github.com/CS2613-WI2023/journal-avery-gallant/wiki/Python#loopsconditionals), but rather than accepting on a boolean true, they accept on any [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) value.  
-Example:  
-![image](https://user-images.githubusercontent.com/64525452/218906783-c10b7766-7749-41c1-a19d-0e79085f37f9.png)
+The if conditional in racket follows this format: `(if (cond. expression) (true expression) (false expression))`, where if cond. expression returns true, then true expression will be executed. otherwise, false expression gets executed.
 
 **LOOPS:**  
-[While](https://www.w3schools.com/js/js_loop_while.asp):  
-While loops operate like if statements, but they repeat their associated code until their condition is no longer truthy, re-evaluating it at the start of every loop.  
-Example:  
-![image](https://user-images.githubusercontent.com/64525452/218904925-c09d251d-1ff2-401b-b28a-2652699273c3.png)  
-
-[For](https://www.w3schools.com/js/js_loop_for.asp):  
-JavaScript uses the common three parameter model of for loop: `for(initial; condition; repeat)`. the `initial` statement executes once at the beginning of the loop, `condition` is checked each loop to determine if it should continue or break, and the `repeat` statement is run every loop.  
-Example:  
-![image](https://user-images.githubusercontent.com/64525452/218905957-5bc0c4e8-6aa7-4f90-b566-50ef5563a7e4.png)
+Because of the de-emphasization of iteration in racket, loops are also de-emphasized. While loops remain unimplemented without importing a library, and for loops exist as a executable identifier, rather than a keyword.  
+For loops follow the format: `(for ([sequence expr]) (body expr))`, where `body expr` will be executed once per item in the sequence returned by `sequence expr`.
 
   ### Functions
 [Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions) in JavaScript are defined with the `function` keyword. Following the keyword, a name and parameters must be provided. Parameters can be given [default values](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters) by simply making them equal a value in the definition. All parameters are optional, and default to `undefined` if no default value is provided. Calling a function looks much the same as defining one, but the keyword is dropped, and the parameters are replaced with the intended values. A function has the option of returning a value, in which case one can put that value in a variable by setting it equal to the function call.  
