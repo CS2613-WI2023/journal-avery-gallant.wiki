@@ -85,12 +85,10 @@ I used this library to concurrently receive user input before beginning the api 
 
   ## Under-the-hood
 
-JavaScript is meant to be run in a browser, rather than as a standalone executable on a pc. For this reason we need to use node.js to handle the execution of the code. Node.js is what is called a runtime environment, and it's purpose is to provide the computer with the tools to turn the code into a executable. [Info about Node](https://www.simplilearn.com/tutorials/nodejs-tutorial/what-is-nodejs).  
+Racket can be used very effectively for scripting due to it's lack of boilerplate and simple syntax, but it also has applications in larger scale programming.
 
-Node is built on the V8 JavaScript engine, which compiles code using "Just in time" compilation, where at first it is interpreted, and then compiled on further executions in such a way that maximizes efficiency. [Info about V8](https://www.geeksforgeeks.org/how-v8-compiles-javascript-code/).  
+According to [this page](https://docs.racket-lang.org/reference/compiler.html#:~:text=Racket%20programs%20and%20expressions%20are,and%20on%2Dthe%2Dfly.), racket compiles on the fly, as it is run. This only occurs after is is converted into bytecode, which saves on compilation time in subsequent runs.
 
-Node manages memory in the background, not requiring any user input to allocate or free it. As with many other languages, node uses a garbage collector system to manage memory. [On the Node.js garbage collector.](https://blog.risingstack.com/node-js-at-scale-node-js-garbage-collection/#:~:text=Memory%20Management%20in%20Node.,-js%20Applications&text=Memory%20management%20provides%20ways%20to,can%20be%20manual%20or%20automatic.)  
-
-JavaScript is best used as part of the HTML5/CSS/JavaScript trio, and as such it interfaces very well with that system.  
+[Memory allocation](https://docs.racket-lang.org/inside/im_memoryalloc.html) is managed automatically with malloc by a garbage collector, but the user can control it manually with the scheme-malloc set of functions.
 
 </details>
