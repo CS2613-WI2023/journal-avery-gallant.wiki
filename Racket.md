@@ -51,7 +51,7 @@ JavaScript supports both single and multi-line [comments](https://www.w3schools.
   <summary>Supported Paradigms</summary>
 
   ## Supported Paradigms
-  Racket is fundamentally very different from the previous two languages we worked with in this course. First of all it's a [functional language](https://www.tutorialspoint.com/functional_programming/functional_programming_introduction.htm), meaning it is very heavily declarative, with little focus on imperative programming. Because of the different flow control, it makes heavy use of recursion rather than iteration, with the former often being the easier and more apparent solution. [Typed racket](https://docs.racket-lang.org/ts-guide/types.html) supports the data types string, char, boolean, numbers (various subtypes), and each identifier is it's own type. Polymorphism is supported according to [this page](https://docs.racket-lang.org/ts-guide/types.html#%28part._.Polymorphism%29), via abstract data structures and function definitions. Classes, as well as inheritance, are provided by the racket/classes library. This functionality wasn't used anywhere in the assignment, but more info can be found [here](https://docs.racket-lang.org/reference/mzlib_class.html#:~:text=inheritance%3A%20An%20object%20of%20a,replaced%20in%20the%20derived%20class.).
+  Racket is fundamentally very different from the previous two languages we worked with in this course. First of all it's a [functional language](https://www.tutorialspoint.com/functional_programming/functional_programming_introduction.htm), meaning it is very heavily declarative, with little focus on imperative programming. Because of the different flow control, it makes heavy use of recursion rather than iteration, with the former often being the easier and more apparent solution. Typing is technically dynamic, since type errors are only detected at runtime, but typing definitely feels different since variables don't exist in quite the same way as other languages. Polymorphism is supported according to [this page](https://docs.racket-lang.org/ts-guide/types.html#%28part._.Polymorphism%29), via abstract data structures and function definitions. Classes, as well as inheritance, are provided by the racket/classes library. This functionality wasn't used anywhere in the assignment, but more info can be found [here](https://docs.racket-lang.org/reference/mzlib_class.html#:~:text=inheritance%3A%20An%20object%20of%20a,replaced%20in%20the%20derived%20class.).
 
 </details>
 
@@ -60,15 +60,10 @@ JavaScript supports both single and multi-line [comments](https://www.w3schools.
 
   ## Data Structures and Libraries
   ### Data Structures
-Primitive types:  
-According to [MDN web docs](https://developer.mozilla.org/en-US/docs/Glossary/Primitive), JavaScript claims primitive types to be data that is not an object, and has no methods or properties. These types are: `string`, `number`, `bigint`, `boolean`, `undefined`, `symbol`, and `null`. Despite having no properties or methods, JavaScript's implementation makes them appear as if they do. An example from the assignment:
-![image](https://user-images.githubusercontent.com/64525452/218863325-1562f39b-de16-4737-a734-db6a57755054.png)  
+The main data structure I used in the assignment is the basic [list](https://docs.racket-lang.org/reference/pairs.html). It is defined with `'(list contents)`, or one of the several list-building functions provided by racket.  
 
-Complex types:  
-JavaScript supports some complex data structures, those important to the assignment were objects, [arrays](https://www.w3schools.com/js/js_arrays.asp), and [dictionaries](https://pietschsoft.com/post/2015/09/05/javascript-basics-how-to-create-a-dictionary-with-keyvalue-pairs) (which don't explicitly exist but can be faked using objects).  
-As with most object-supporting languages, JavaScript allows programmers to create their own complex types through the use of objects. These can be created as shown [here](https://www.tutorialspoint.com/What-are-Complex-Data-types-in-JavaScript#:~:text=The%20typeof%20operator%20is%20used,are%20called%20complex%20data%20types.), or through the use of a class as a template. And, of course, the language has some built-in objects for programmers to use as well, such as the very important promises.  
-Like python's lists, JavaScript's arrays are more versatile than most. They allow the use of `push()` to append items, and `pop()` to remove them.  
-JavaScript's dictionaries fit the standard implementation of values accessed by keys.
+### Types  
+Due to the way racket programming works, types are not often mentioned explicitly. However, [Typed racket](https://docs.racket-lang.org/ts-guide/types.html) does support data types string, char, boolean, numbers (various subtypes), and each identifier is it's own type.
 
 ### Libraries
 Aside from the standard library, I used only one library.  
