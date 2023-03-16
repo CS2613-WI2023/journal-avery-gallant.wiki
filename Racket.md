@@ -5,8 +5,8 @@
   ## Syntax & Semantics
   
   ### Code Structure
-Racket is wildly different from the other languages covered so far in this course, in many ways. Syntactically, aside from the special characters  ( ) [ ] { } " , ' ` ; # | \ as well as number constants, almost every sequence of characters is treated as an identifier. An identifier is used in conjunction with the word define and an expression (and optionally some other identifiers as parameters) to bind that identifier to the expression. Ex: (define (name arg1 arg2 ... argN) expression). From there on the identifier, along with it's args if defined with some, will act like an alias for the expression it was defined with. Depending on the expression used, this can act as a constant or a function call.  
-Racket code is very simple, consisting almost entirely of parentheses and identifiers. For this reason, there's not nearly as much to describe as in other languages, but I'll cover some situations I found important in addition to the basic syntax.  
+Racket is wildly different from the other languages covered so far in this course, in many ways. Syntactically, aside from the special characters  `( ) [ ] { } " , ' ` ; # | \` as well as number constants, almost every sequence of characters is treated as an identifier. An identifier is used in conjunction with the word define and an expression (and optionally some other identifiers as parameters) to bind that identifier to the expression. Ex: `(define (name arg1 arg2 ... argN) expression)`. From there on, the identifier, along with it's args if defined with some, will act like an alias for the expression it was defined with. Depending on the expression used, this can act as a constant or a function call.  
+Racket code is very simple, consisting almost entirely of parentheses and identifiers. For this reason, there's not nearly as much to describe as in other languages so this section will be quite a bit shorter than for the other languages.
 
   ### Data Structures  
 [Lists](https://docs.racket-lang.org/reference/pairs.html) are defined with `'(list contents)`, or one of the several list-building functions provided by racket.
@@ -19,18 +19,10 @@ The if conditional in racket follows this format: `(if (cond. expression) (true 
 
 **LOOPS:**  
 Because of the de-emphasization of iteration in racket, loops are also de-emphasized. While loops remain unimplemented without importing a library, and for loops exist as a executable identifier, rather than a keyword.  
-For loops follow the format: `(for ([sequence expr]) (body expr))`, where `body expr` will be executed once per item in the sequence returned by `sequence expr`.
-
-  ### Functions
-[Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions) in JavaScript are defined with the `function` keyword. Following the keyword, a name and parameters must be provided. Parameters can be given [default values](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters) by simply making them equal a value in the definition. All parameters are optional, and default to `undefined` if no default value is provided. Calling a function looks much the same as defining one, but the keyword is dropped, and the parameters are replaced with the intended values. A function has the option of returning a value, in which case one can put that value in a variable by setting it equal to the function call.  
-Example of Function:  
-![image](https://user-images.githubusercontent.com/64525452/218908861-74158997-8adf-4400-b8b1-c3da51a96d10.png)
-
-[Anonymous functions](https://www.javascripttutorial.net/javascript-anonymous-functions/) are functions defined without a name. These are often used as callback functions, and get defined in the parameters of another function call. There are two syntaxes for anonymous functions, both of which can be seen in this example, which provides two callback functions as parameters for `someFunc`:  
-![image](https://user-images.githubusercontent.com/64525452/218909725-9f405f53-1cc8-4920-950c-79787545ceb7.png)   
+[For loops](https://docs.racket-lang.org/guide/for.html) follow the format: `(for ([sequence expr]) (body expr))`, where `body expr` will be executed once per item in the sequence returned by `sequence expr`.  
 
   ### Comments
-JavaScript supports both single and multi-line [comments](https://www.w3schools.com/js/js_comments.asp). Single line comments are signified by `//` and multi-line comments start with `/*` and end with `*/`.  
+Racket uses `;` to signify comments, and has no built-in support for multi-line comments. 
 </details>
 
 <details>
