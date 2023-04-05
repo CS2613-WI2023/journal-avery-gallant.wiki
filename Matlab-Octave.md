@@ -5,16 +5,18 @@
   ## Syntax & Semantics
   
   ### Code Structure
-Matlab has relatively simple syntax. Line ends are denoted by `;`, array indexing and function calls both
-Racket is wildly different from the other languages covered so far in this course, in many ways. Syntactically, aside from the special characters  `( ) [ ] { } " , ' ` ; # | \` as well as number constants, almost every sequence of characters is treated as an identifier. An identifier is used in conjunction with the word define and an expression (and optionally some other identifiers as parameters) to bind that identifier to the expression. Ex: `(define (name arg1 arg2 ... argN) expression)`. From there on, the identifier, along with it's args if defined with some, will act like an alias for the expression it was defined with. Depending on the expression used, this can act as a constant or a function call.  
-Racket code is very simple, consisting almost entirely of parentheses and identifiers. For this reason, there's not nearly as much to describe as in other languages so this section will be quite a bit shorter than for the other languages.
+Matlab has relatively simple syntax. Line ends are denoted by `;`, blocks of code are defined by a statement at the top and an `end` at the bottom. Indentation does not matter, but it's still good and common practice to indent code inside of functions, loops, and conditionals. Variables are defined with the simple `name = value`. 
+
+  ### Functions
+Function definitions follow the format: `function <return variable name> = <function name>(<param 1>, <param 2>, ... <param N>)`.  
+Function calls (as far as I used them on the assignment) follow the format: `<function name>(param1, param2, ... paramN)`.
 
   ### Data Structures  
 Arrays are initialized either by using a built in function (eg. zeros, cell) or with comma separated values and semicolon separated rows between square brackets (eg. `[1, 2, 3; 4, 5, 6]`)  
 They are indexed with parentheses. The first parameter represents the row(s) to access and the second the column(s). Multiple rows or columns can be accessed with `:`, as shown in the example.  
 Ex:  
 Accessing the 3rd element in a 2d array: `arr(3)`  
-Accessing the all elements of the 3rd to 5th rows of a matrix: `mx(3:5, :)`
+Accessing the all elements of the 3rd to 5th rows of a matrix: `mx(3:5, : )`
 
   ### Loops/Conditionals
 Racket handles loops and conditionals much differently from other languages.
