@@ -46,8 +46,7 @@ By far the most often used data structure in matlab is the matrix. The language
 A list of matlab's supported types can be found [here](https://www.mathworks.com/help/matlab/data-types.html). The language is dynamically typed.
 
 ### Libraries
-Aside from the standard library, I used only one library.  
-math/special-functions provided the gamma function, which I used to calculate the factorials in question 3.  
+I did not import any external libraries for this assignment. The standard library was extensive enough to cover all of my needs.
 
 </details>
 
