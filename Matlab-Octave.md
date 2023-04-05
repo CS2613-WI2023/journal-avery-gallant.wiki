@@ -8,7 +8,7 @@
 Matlab has relatively simple syntax. Line ends are denoted by `;`, blocks of code are defined by a statement at the top and an `end` at the bottom. Indentation does not matter, but it's still good and common practice to indent code inside of functions, loops, and conditionals. Variables are defined with the simple `name = value`. 
 
   ### Functions
-Function definitions follow the format: `function <return variable name> = <function name>(<param 1>, <param 2>, ... <param N>)`.  
+Function definitions follow the format: `function <return variable name> = <function name>(<param 1>, <param 2>, ... <param N>)` and they end with the `end` keyword.  
 Function calls (as far as I used them on the assignment) follow the format: `<function name>(param1, param2, ... paramN)`.
 
   ### Data Structures  
