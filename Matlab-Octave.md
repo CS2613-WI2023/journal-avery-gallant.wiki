@@ -5,24 +5,28 @@
   ## Syntax & Semantics
   
   ### Code Structure
+Matlab has relatively simple syntax. Line ends are denoted by `;`, array indexing and function calls both
 Racket is wildly different from the other languages covered so far in this course, in many ways. Syntactically, aside from the special characters  `( ) [ ] { } " , ' ` ; # | \` as well as number constants, almost every sequence of characters is treated as an identifier. An identifier is used in conjunction with the word define and an expression (and optionally some other identifiers as parameters) to bind that identifier to the expression. Ex: `(define (name arg1 arg2 ... argN) expression)`. From there on, the identifier, along with it's args if defined with some, will act like an alias for the expression it was defined with. Depending on the expression used, this can act as a constant or a function call.  
 Racket code is very simple, consisting almost entirely of parentheses and identifiers. For this reason, there's not nearly as much to describe as in other languages so this section will be quite a bit shorter than for the other languages.
 
   ### Data Structures  
-[Lists](https://docs.racket-lang.org/reference/pairs.html) are defined with `'(list contents)`, or one of the several list-building functions provided by racket.
+Arrays are initialized either by using a built in function (eg. zeros, cell) or with comma separated values and semicolon separated rows between square brackets (eg. `[1, 2, 3; 4, 5, 6]`)  
+They are indexed with parentheses. The first parameter represents the row(s) to access and the second the column(s). Multiple rows or columns can be accessed with `:`, as shown in the example.  
+Ex:  
+Accessing the 3rd element in a 2d array: `arr(3)`  
+Accessing the all elements of the 3rd to 5th rows of a matrix: `mx(3:5, :)`
 
   ### Loops/Conditionals
 Racket handles loops and conditionals much differently from other languages.
 
 **CONDITIONALS:**  
-The if conditional in racket follows this format: `(if (cond. expression) (true expression) (false expression))`, where if cond. expression returns true, then true expression will be executed. otherwise, false expression gets executed.
+The if conditional in matlab follows this format: The block is started with `if <condition>`, and ended with the `end` keyword. Between those, if the `elseif <condition>` or `else` keywords are present, then the lines of code below them will follow their respective conditions.
 
 **LOOPS:**  
-Because of the de-emphasization of iteration in racket, loops are also de-emphasized. While loops remain unimplemented without importing a library, and for loops exist as a executable identifier, rather than a keyword.  
-[For loops](https://docs.racket-lang.org/guide/for.html) follow the format: `(for ([sequence expr]) (body expr))`, where `body expr` will be executed once per item in the sequence returned by `sequence expr`.  
+Loops are formatted very similarly to if statements in matlab. While loops use the format: `while <condition>` and for loops follow: `for <iterated variable> = <startvalue>:<endvalue>`. Both of these loops are terminated with the `end` keyword as well.  
 
   ### Comments
-Racket uses `;` to signify comments, and has no built-in support for multi-line comments. 
+Matlab uses `%` to signify single line comments, and multi-line comments begin with `%{` and end with `%}`
 </details>
 
 <details>
