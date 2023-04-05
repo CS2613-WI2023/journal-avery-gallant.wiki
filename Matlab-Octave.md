@@ -51,7 +51,7 @@ Matlab supports [several paradigms](https://www.cdslab.org/matlab/notes/prelimin
 By far the most often used data structure in matlab is the matrix/vector/array. Several other data structures are listed in the link below, several of which I used in the assignment. Those are categorical arrays, tables, and cell arrays.
 
 ### Types  
-A list of matlab's supported types can be found [here](https://www.mathworks.com/help/matlab/data-types.html). The language is dynamically typed, so the exact type of a variable often does not matter to a user (unless they explicitly need a certain type).
+A list of matlab's supported types can be found [here](https://www.cdslab.org/matlab/notes/values-variables-types/values/index.html). The language is dynamically typed, so the exact type of a variable often does not matter to a user (unless they explicitly need a certain type).
 
 ### Libraries
 I did not import any external libraries for this assignment. The standard library was extensive enough to cover all of my needs.
