@@ -1,3 +1,5 @@
+There are fewer references to outside materials in this report because I just don't like matlab's offical documentation very much, and I couldn't find as many good external resources as I could with the other languages. As such I mostly based it off of my own observations and examples I found online.  
+
 <details>
 
   <summary>Syntax & Semantics</summary>
