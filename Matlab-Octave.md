@@ -54,9 +54,9 @@ math/special-functions provided the gamma function, which I used to calculate th
 
   ## Under-the-hood
 
-Racket can be used very effectively for scripting due to it's lack of boilerplate and simple syntax, but it also has applications in larger scale programming.
+Matlab has little boilerplate, so it can be used very easily to script mathematical and statistical problems, with the added benefit of easy graph and chart creation to display the results.
 
-According to [this page](https://docs.racket-lang.org/reference/compiler.html#:~:text=Racket%20programs%20and%20expressions%20are,and%20on%2Dthe%2Dfly.), racket compiles on the fly, as it is run. This only occurs after is is converted into bytecode, which saves on compilation time in subsequent runs.
+Matlab is interpreted when run from the editor, with code being executed on the fly. This works very well with it's use as a scripting language. There exists a compiler provided by mathworks that lets users compile their programs though. Info on matlab interpreter/compiler [here](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html#:~:text=MATLAB%20is%20an%20interpreted%20language%2C%20meaning%20that%2C%20as%20soon%20as,be%20executed%20later%20when%20desired.).
 
 [Memory allocation](https://docs.racket-lang.org/inside/im_memoryalloc.html) is managed automatically with malloc by a garbage collector, but the user can control it manually with the scheme-malloc set of functions.
 
