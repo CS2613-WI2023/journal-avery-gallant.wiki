@@ -29,7 +29,9 @@ Racket uses `;` to signify comments, and has no built-in support for multi-line 
   <summary>Supported Paradigms</summary>
 
   ## Supported Paradigms
-  Racket is fundamentally very different from the previous two languages we worked with in this course. First of all it's a [functional language](https://www.tutorialspoint.com/functional_programming/functional_programming_introduction.htm), meaning it is very heavily declarative, with little focus on imperative programming. Because of the different flow control, it makes heavy use of recursion rather than iteration, with the former often being the easier and more apparent solution. Typing is technically dynamic, since type errors are only detected at runtime, but typing definitely feels different since variables don't exist in quite the same way as other languages. Polymorphism is supported according to [this page](https://docs.racket-lang.org/ts-guide/types.html#%28part._.Polymorphism%29), via abstract data structures and function definitions. Classes, as well as inheritance, are provided by the racket/classes library. This functionality wasn't used anywhere in the assignment, but more info can be found [here](https://docs.racket-lang.org/reference/mzlib_class.html#:~:text=inheritance%3A%20An%20object%20of%20a,replaced%20in%20the%20derived%20class.).
+Matlab supports [several paradigms](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html#:~:text=MATLAB%20is%20a%20multi,object%2Doriented%20programming%20(OOP)), depending on how the user wishes to use it. Programming the assignments, I primarily used the built in mathematical and graphing functions in an imperative manner. Due to it's statistical and mathematical focus, programming in matlab is very array and matrix focused, with many functions taking them in as parameters or returning them. Typing is dynamic, and numerical values make up the majority of those used while programming. Matlab makes heavy use of polymorphism, with many to most built in functions allowing a variety of different parameter combinations, and the dynamic typing allows for even more polymorphic capabilities.
+[Classes](https://www.mathworks.com/help/matlab/object-oriented-programming.html) do exist in matlab, but I didn't personally make use of them in any of the assignment questions.
+
 
 </details>
 
@@ -38,10 +40,10 @@ Racket uses `;` to signify comments, and has no built-in support for multi-line 
 
   ## Data Structures and Libraries
   ### Data Structures
-The main data structure I used in the assignment is the basic [list](https://docs.racket-lang.org/reference/pairs.html). It is defined with `'(list contents)`, or one of the several list-building functions provided by racket.  
+By far the most often used data structure in matlab is the matrix. The language
 
 ### Types  
-Due to the way racket programming works, types are not often mentioned explicitly. However, [Typed racket](https://docs.racket-lang.org/ts-guide/types.html) does support data types string, char, boolean, numbers (various subtypes), and each identifier is it's own type.
+A list of matlab's supported types can be found [here](https://www.mathworks.com/help/matlab/data-types.html). The language is dynamically typed.
 
 ### Libraries
 Aside from the standard library, I used only one library.  
@@ -58,6 +60,6 @@ Matlab has little boilerplate, so it can be used very easily to script mathemati
 
 Matlab is interpreted when run from the editor, with code being executed on the fly. This works very well with it's use as a scripting language. There exists a compiler provided by mathworks that lets users compile their programs though. Info on matlab interpreter/compiler [here](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html#:~:text=MATLAB%20is%20an%20interpreted%20language%2C%20meaning%20that%2C%20as%20soon%20as,be%20executed%20later%20when%20desired.).
 
-[Memory allocation](https://docs.racket-lang.org/inside/im_memoryalloc.html) is managed automatically with malloc by a garbage collector, but the user can control it manually with the scheme-malloc set of functions.
+I cannot find much info about memory in matlab, but as far as I can tell, memory is managed entirely by the interpreter and inaccessible to the user.
 
 </details>
