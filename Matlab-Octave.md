@@ -1,5 +1,3 @@
-There are fewer references to outside materials in this report because I just don't like matlab's offical documentation very much, and I couldn't find as many good external resources as I could with the other languages. As such I mostly based it off of my own observations and examples I found online.  
-
 <details>
 
   <summary>Syntax & Semantics</summary>
@@ -10,7 +8,7 @@ There are fewer references to outside materials in this report because I just do
 Matlab has relatively simple syntax. Line ends are denoted by `;`, blocks of code are defined by a statement at the top and an `end` at the bottom. Indentation does not matter, but it's still good and common practice to indent code inside of functions, loops, and conditionals. Variables are defined with the simple `name = value`. 
 
   ### Functions
-Function definitions follow the format: `function <return variable name> = <function name>(<param 1>, <param 2>, ... <param N>)` and they end with the `end` keyword.  
+[Function definitions](https://www.cdslab.org/matlab/notes/program-units/functions/index.html) follow the format: `function <return variable name> = <function name>(<param 1>, <param 2>, ... <param N>)` and they end with the `end` keyword.  
 Function calls (as far as I used them on the assignment) follow the format: `<function name>(param1, param2, ... paramN)`.
 
   ### Data Structures  
@@ -24,10 +22,10 @@ Accessing the all elements of the 3rd to 5th rows of a matrix: `mx(3:5, : )`
 Racket handles loops and conditionals much differently from other languages.
 
 **CONDITIONALS:**  
-The if conditional in matlab follows this format: The block is started with `if <condition>`, and ended with the `end` keyword. Between those, if the `elseif <condition>` or `else` keywords are present, then the lines of code below them will follow their respective conditions.
+The [if conditional](https://www.cdslab.org/matlab/notes/control-constructs/branching/index.html) in matlab follows this format: The block is started with `if <condition>`, and ended with the `end` keyword. Between those, if the `elseif <condition>` or `else` keywords are present, then the lines of code below them will follow their respective conditions.
 
 **LOOPS:**  
-Loops are formatted very similarly to if statements in matlab. While loops use the format: `while <condition>` and for loops follow: `for <iterated variable> = <startvalue>:<endvalue>`. Both of these loops are terminated with the `end` keyword as well.  
+[Loops](https://www.cdslab.org/matlab/notes/control-constructs/looping/index.html) are formatted very similarly to if statements in matlab. While loops use the format: `while <condition>` and for loops follow: `for <iterated variable> = <startvalue>:<endvalue>`. Both of these loops are terminated with the `end` keyword as well.  
 
   ### Comments
 Matlab uses `%` to signify single line comments, and multi-line comments begin with `%{` and end with `%}`
